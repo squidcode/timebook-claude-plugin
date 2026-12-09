@@ -48,4 +48,4 @@ Time tracking is free. Invoicing and bookkeeping need Timebook Pro
 
 ## Support
 
-support@usetimebook.com · Timebook is operated by Squidcode LLC.
+[usetimebook.com/support](https://usetimebook.com/support) · support@usetimebook.com · Timebook is operated by Squidcode LLC.
