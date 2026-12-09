@@ -9,7 +9,7 @@ Timebook account and teaches it two workflows.
 In Claude, add **Timebook** from the Claude directory. In Claude Code:
 
 ```
-/plugin install timebook --marketplace squidcode/timebook-claude-plugin
+/plugin install usetimebook --marketplace squidcode/timebook-claude-plugin
 ```
 
 ## What's inside

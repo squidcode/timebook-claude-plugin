@@ -1,5 +1,5 @@
 {
-  "name": "timebook",
+  "name": "usetimebook",
   "version": "1.0.0",
   "description": "Time tracking, invoicing and bookkeeping for freelancers and single-member LLCs. Log time and run timers, turn unbilled hours into draft invoices, chase overdue invoices, match bank deposits to invoices, categorize bank transactions with vendor rules, and report profit and loss. Claude previews every change and asks before saving; each change is recorded in your Timebook audit log with a Change ID.",
   "author": {

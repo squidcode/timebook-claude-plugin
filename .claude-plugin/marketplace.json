@@ -1,5 +1,5 @@
 {
-  "name": "timebook",
+  "name": "usetimebook",
   "owner": {
     "name": "Squidcode LLC",
     "email": "hello@squidcode.com"
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "timebook",
+      "name": "usetimebook",
       "source": "./",
       "description": "Time tracking, invoicing and bookkeeping for freelancers and solo LLCs."
     }
