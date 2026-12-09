@@ -1,0 +1,17 @@
+{
+  "name": "timebook",
+  "version": "1.0.0",
+  "description": "Time tracking, invoicing and bookkeeping for freelancers and single-member LLCs. Log time and run timers, turn unbilled hours into draft invoices, chase overdue invoices, match bank deposits to invoices, categorize bank transactions with vendor rules, and report profit and loss. Claude previews every change and asks before saving; each change is recorded in your Timebook audit log with a Change ID.",
+  "author": {
+    "name": "Squidcode LLC",
+    "url": "https://usetimebook.com",
+    "email": "hello@squidcode.com"
+  },
+  "homepage": "https://usetimebook.com/docs/mcp",
+  "repository": "https://github.com/squidcode/timebook-claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://usetimebook.com/privacy",
+  "termsOfServiceUrl": "https://usetimebook.com/terms",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["time-tracking", "invoicing", "bookkeeping", "freelance", "llc", "accounting", "timesheets"]
+}

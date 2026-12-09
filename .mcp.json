@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "timebook": {
+      "type": "http",
+      "url": "https://usetimebook.com/mcp"
+    }
+  }
+}

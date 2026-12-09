@@ -1,0 +1,17 @@
+{
+  "name": "timebook",
+  "owner": {
+    "name": "Squidcode LLC",
+    "email": "hello@squidcode.com"
+  },
+  "metadata": {
+    "description": "Timebook: time tracking, invoicing and bookkeeping for freelancers and single-member LLCs."
+  },
+  "plugins": [
+    {
+      "name": "timebook",
+      "source": "./",
+      "description": "Time tracking, invoicing and bookkeeping for freelancers and solo LLCs."
+    }
+  ]
+}
