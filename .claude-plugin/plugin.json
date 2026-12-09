@@ -6,11 +6,11 @@
   "author": {
     "name": "Squidcode LLC",
     "url": "https://usetimebook.com",
-    "email": "hello@squidcode.com"
+    "email": "support@usetimebook.com"
   },
   "homepage": "https://usetimebook.com/docs/mcp",
   "documentationUrl": "https://usetimebook.com/docs/mcp",
-  "supportUrl": "mailto:hello@squidcode.com",
+  "supportUrl": "mailto:support@usetimebook.com",
   "repository": "https://github.com/squidcode/timebook-claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://usetimebook.com/privacy",
